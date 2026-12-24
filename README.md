@@ -1,16 +1,3 @@
-# Agile-Assignment2
-solved Example
-Agile Tam Mini Project 
-#Project Description 
-This project is developed as part of an Agile practical assignment to understand team collaboration and version control 
-##Team Members
-- Student A
-- Student B
-- Student C
-##Tools Used
-- GitHub
-- Agile Board
-- Markdown
-##Banching Strategy
-- main: stable code
-- feature branches: individual features
+Branch: Login Page (from main)
+
+Summary: Implements the user authentication and sign-in flow, including the login interface, input validation, and session/error handling, isolated from main until verified and merged.
